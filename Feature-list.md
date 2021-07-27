@@ -21,8 +21,14 @@
 ## 3. Leasing an item on a post.
 * have the ability to borrow an item on a post for a set period of time.
 
+<br>
+<br>
+
 ## 4. Search functionality
 * search for a specific time of item near a certain location.
+
+<br>
+<br>
 
 ## 5. Bonus
 * as a lender leave a review on a post after having used the item set post.
