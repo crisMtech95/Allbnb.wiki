@@ -23,3 +23,29 @@
 
 <br>
 <br>
+
+## Creating a post as a leaser/lender
+* As a logged in User i would like to be able to create a post by location.
+  * I would like my post to be visible to other users that are looking for an item of the type i specified near my location.
+    * So that they can request a lease if they accept the conditions specified in the post.
+       * i would like the item on my post to only be available by one user at a time. 
+         * at last i would like to be able to change and delete my post in case i want to change my conditions or if the item is not longer availble
+
+<br>
+<br>
+
+## Renting an item as a leasee/borrower
+* As a logged in User that registered as a borrower.
+  * i would like to be able to search up all the items by type and location.
+    * i would like to have a calendar that easily shows me when those items are free to borrow.
+       * i would like to be able to borrow those items for a specified period of time.
+          * i would like to be able to cancel or update my request for an item in case my needs for it have change.
+
+
+<br>
+<br>
+
+## Reviews 
+* as a leasee/Borrower i would like to be able to leave a review for the items that i have rented.
+  * i would also like edit and delete my reviews.
+    * at last i would like to be able to see other people's reviews on the items that might want to borrow.
